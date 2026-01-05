@@ -2,8 +2,8 @@ from sqlalchemy import create_engine, text
 
 # Your database details
 DB_USER = "postgres"
-DB_PASSWORD = "sayeed2026!" 
-DB_HOST = "crypto-db.c6lgk8qqkp23.us-east-1.rds.amazonaws.com"
+DB_PASSWORD = "YOUR_DBPASSWORD" 
+DB_HOST = "YOUR_DBHOST"
 DB_PORT = "5432"
 DB_NAME = "postgres"
 
