@@ -3,8 +3,8 @@ from sqlalchemy import create_engine
 
 # Database details
 DB_USER = "postgres"
-DB_PASSWORD = "SayeedProject2026" # The new, clean password
-DB_HOST = "crypto-db.c6lgk8qqkp23.us-east-1.rds.amazonaws.com"
+DB_PASSWORD = "YOUR_DBPASSWORD" # The new, clean password
+DB_HOST = "...."
 DB_PORT = "5432"
 DB_NAME = "postgres"
 
